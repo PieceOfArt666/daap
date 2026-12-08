@@ -1,0 +1,15 @@
+{
+  "appId": "com.lockom.mobile",
+  "appName": "Lockom",
+  "webDir": "dist",
+  "backgroundColor": "#f8f5f1",
+  "plugins": {
+    "StatusBar": {
+      "style": "LIGHT",
+      "backgroundColor": "#f8f5f1"
+    },
+    "Keyboard": {
+      "resize": "body"
+    }
+  }
+}

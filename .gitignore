@@ -1,0 +1,13 @@
+node_modules/
+server/.env
+dist/
+android/.gradle/
+android/local.properties
+android/build/
+android/app/build/
+ios/App/Pods/
+ios/App/DerivedData/
+*.apk
+*.aab
+*.zip
+tmp/
